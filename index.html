@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adopt a Friend | Find Your Perfect Companion</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="app">
+      <header class="header">
+        <nav class="navbar">
+          <div class="logo">PawPal</div>
+          <button class="hamburger" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+          <ul class="nav-links">
+            <li><a href="#hero" data-i18n="nav.home">Home</a></li>
+            <li><a href="#benefits" data-i18n="nav.benefits">Why Adopt?</a></li>
+            <li><a href="#gallery" data-i18n="nav.gallery">Our Friends</a></li>
+            <li><a href="#contact" class="btn-primary" data-i18n="nav.contact">Contact Us</a></li>
+            <li>
+              <select id="language-switcher" class="lang-select">
+                <option value="en">🇺🇸 EN</option>
+                <option value="pt">🇧🇷 PT</option>
+              </select>
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <section id="hero" class="hero-section">
+          <div class="hero-content">
+            <h1><span data-i18n="hero.title.start">Find Your New</span> <span class="highlight" data-i18n="hero.title.highlight">Best Friend</span></h1>
+            <p data-i18n="hero.subtitle">
+              Open your heart and home to a furry companion. Experience the
+              unconditional love that only a rescue pet can give.
+            </p>
+            <div class="hero-buttons">
+              <button class="btn-primary" data-i18n="hero.cta_primary">Adopt Now</button>
+              <button class="btn-secondary" data-i18n="hero.cta_secondary">Learn More</button>
+            </div>
+          </div>
+          <div class="hero-image">
+            <!-- Placeholder for hero image, will be replaced by CSS background or img tag -->
+            <div class="image-placeholder"></div>
+          </div>
+        </section>
+
+        <section id="benefits" class="benefits-section">
+          <div class="section-header">
+            <h2 data-i18n="benefits.title">Why Adopt?</h2>
+            <p data-i18n="benefits.subtitle">Adopting a pet is a rewarding experience that changes lives.</p>
+          </div>
+          <div class="benefits-grid">
+            <div class="benefit-card">
+              <div class="icon">❤️</div>
+              <h3 data-i18n="benefits.card1.title">Save a Life</h3>
+              <p data-i18n="benefits.card1.desc">
+                By adopting, you're giving a second chance to a deserving
+                animal.
+              </p>
+            </div>
+            <div class="benefit-card">
+              <div class="icon">🏠</div>
+              <h3 data-i18n="benefits.card2.title">Unconditional Love</h3>
+              <p data-i18n="benefits.card2.desc">
+                Rescue pets are known for their immense gratitude and loyalty.
+              </p>
+            </div>
+            <div class="benefit-card">
+              <div class="icon">🤝</div>
+              <h3 data-i18n="benefits.card3.title">Support Shelters</h3>
+              <p data-i18n="benefits.card3.desc">
+                Your adoption helps shelters rescue and care for more animals.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+          <div class="section-header">
+            <h2 data-i18n="gallery.title">Meet Our Friends</h2>
+            <p data-i18n="gallery.subtitle">These cuties are waiting for a forever home.</p>
+          </div>
+          <div class="gallery-grid">
+            <!-- Dynamic content or static placeholders -->
+            <div class="pet-card">
+              <div class="pet-image" style="background-color: #eee"></div>
+              <div class="pet-info">
+                <h3>Luna</h3>
+                <p><span data-i18n="pet.age.2y">2 years</span> • <span data-i18n="pet.gender.female">Female</span></p>
+              </div>
+            </div>
+            <div class="pet-card">
+              <div class="pet-image" style="background-color: #eee"></div>
+              <div class="pet-info">
+                <h3>Max</h3>
+                <p><span data-i18n="pet.age.4m">4 months</span> • <span data-i18n="pet.gender.male">Male</span></p>
+              </div>
+            </div>
+            <div class="pet-card">
+              <div class="pet-image" style="background-color: #eee"></div>
+              <div class="pet-info">
+                <h3>Bella</h3>
+                <p><span data-i18n="pet.age.3y">3 years</span> • <span data-i18n="pet.gender.female">Female</span></p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer id="contact" class="footer">
+        <div class="footer-content">
+          <div class="footer-logo">PawPal</div>
+          <p data-i18n="footer.tagline">Connecting pets with loving families.</p>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">Facebook</a>
+            <a href="#">Twitter</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p data-i18n="footer.copyright">&copy; 2024 PawPal Adoption. All rights reserved.</p>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
